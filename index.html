@@ -1,3 +1,33 @@
 <!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#181a1c"/><title>Свод • ARG Workbench</title><link rel="icon" type="image/png" sizes="32x32" href="./favicon.png"/><link rel="icon" type="image/svg+xml" href="./favicon.svg"/>  <script type="module" crossorigin src="./assets/index-D-NsrHsb.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CNuoHh9Q.css">
+  <style id="svod-roomy-text-fields">
+    /* Larger multiline editors; preserve the existing automatic sizing of decoders. */
+    :root {
+      --svod-editor-min: clamp(180px, 24vh, 260px);
+      --svod-compact-editor-min: clamp(144px, 19vh, 210px);
+    }
+    textarea:not([readonly]) {
+      box-sizing: border-box;
+      min-height: var(--svod-editor-min);
+    }
+    .text-mode .tx-area textarea.tx-field:not([readonly]) {
+      min-height: var(--svod-editor-min);
+    }
+    .text-mode .tx-area.tx-compact textarea.tx-field:not([readonly]) {
+      min-height: var(--svod-compact-editor-min);
+    }
+    #symbol-output {
+      box-sizing: border-box;
+      min-height: var(--svod-editor-min);
+      max-height: clamp(320px, 72vh, 800px);
+      field-sizing: content;
+      resize: vertical;
+    }
+    @media (max-width: 600px) {
+      :root {
+        --svod-editor-min: clamp(144px, 22vh, 190px);
+        --svod-compact-editor-min: clamp(120px, 18vh, 160px);
+      }
+    }
+  </style>
 </head><body><div id="root"></div></body></html>
