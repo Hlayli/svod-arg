@@ -1,0 +1,6 @@
+Tesseract.js 6.0.1 and Tesseract.js-core 6.x, Apache-2.0.
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+English/Russian models from @tesseract.js-data 1.0.0, Tesseract traineddata, Apache-2.0.
+https://github.com/tesseract-ocr/tessdata_best
+Both core variants use the LSTM OCR engine. The image stays in the browser.
